@@ -9,14 +9,14 @@
 The **Piloterr Blocket Scraper API** lets you extract public data from Blocket as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
 - **Blocket Ad API** — One Blocket classified.
-- **Blocket Search API** — Blocket classifieds search.
+- **Blocket Search API** — Search Blocket Till salu, the general for-sale marketplace on Blocket, by keyword or results URL with paging.
 
 Use it for listing monitoring, price benchmarks, stock sourcing or market analytics on second-hand and vehicle marketplaces.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
 | [Blocket Ad API](#blocket-ad-api) | `/v2/blocket/ad` | 100 | One Blocket classified. query is the full ad URL from a search result. |
-| [Blocket Search API](#blocket-search-api) | `/v2/blocket/search` | 200 | Blocket classifieds search. query is a keyword such as cykel, or a results URL. page starts at 1. Blocket Till salu, the general for-sale marketplace at `/recommerce/forsale`. Mobility, including cars, is not searched. |
+| [Blocket Search API](#blocket-search-api) | `/v2/blocket/search` | 200 | Search Blocket Till salu, the general for-sale marketplace on Blocket, by keyword or results URL with paging. Mobility, including cars, is not searched. |
 
 ## Table of contents
 
@@ -154,7 +154,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Blocket Search API
 
-Blocket classifieds search. query is a keyword such as cykel, or a results URL. page starts at 1. Blocket Till salu, the general for-sale marketplace at `/recommerce/forsale`. Mobility, including cars, is not searched.
+Search Blocket Till salu, the general for-sale marketplace on Blocket, by keyword or results URL with paging. Mobility, including cars, is not searched.
 
 `GET | POST https://api.piloterr.com/v2/blocket/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -362,12 +362,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Autoplius Scraper API](https://github.com/piloterr/autoplius-scraper)
 - [AutoScout24 Scraper API](https://github.com/piloterr/autoscout24-scraper)
+- [Autotalli Scraper API](https://github.com/piloterr/autotalli-scraper)
 - [Autotrader Scraper API](https://github.com/piloterr/autotrader-scraper)
-- [Bland Scraper API](https://github.com/piloterr/bland-scraper)
-- [Copart Scraper API](https://github.com/piloterr/copart-scraper)
-- [Craigslist Scraper API](https://github.com/piloterr/craigslist-scraper)
-- [DBA Scraper API](https://github.com/piloterr/dba-scraper)
+- [Autovit Scraper API](https://github.com/piloterr/autovit-scraper)
+- [Bazoš Scraper API](https://github.com/piloterr/bazos-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
